@@ -29,4 +29,4 @@ I build simple, useful tools and practical SaaS products with an open source min
 | :-- | :-- |
 | **Languages** | `c#` `typescript` `javascript` `python` `go` |
 | **Frameworks** | `.net` `react` `next.js` `vue` `node.js` |
-| **Data & cloud** | `postgresql` `mongodb` `aws` |
+| **Data & cloud** | `postgresql` `mssql` `mongodb` `aws` |

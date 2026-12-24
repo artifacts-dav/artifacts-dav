@@ -2,7 +2,7 @@
 <a href="https://artifacts.mx/#david">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/artifacts-dav/artifacts-dav/main/assets/header-dark.svg">
-    <img src="https://raw.githubusercontent.com/artifacts-dav/artifacts-dav/main/assets/header-light.svg" width="100%" alt="David Rdz-Reveles, software developer in Mexico. Open source tools and SaaS products.">
+    <img src="https://raw.githubusercontent.com/artifacts-dav/artifacts-dav/main/assets/header-light.svg" width="100%" alt="David Rdz-Reveles, software engineer in Mexico. Open source tools and SaaS products.">
   </picture>
 </a>
 </p>
